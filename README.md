@@ -1,10 +1,10 @@
-# 📚 Assistente RAG
+# Assistente RAG
 
 **Assistente de perguntas e respostas sobre documentos, que cita as fontes e avisa quando não sabe.** Você envia PDFs, TXTs ou arquivos Markdown, faz uma pergunta, e o sistema busca os trechos relevantes, responde usando só esses trechos e mostra de onde tirou cada informação. Quando a resposta não está nos documentos, ele diz isso em vez de inventar.
 
-🔗 **[Testar a aplicação](https://assistente-rag.streamlit.app/)** (funciona sem chave de API; para respostas geradas pelo Gemini, cole sua chave na barra lateral)
+**[Testar a aplicação](https://assistente-rag.streamlit.app/)** (funciona sem chave de API; para respostas geradas pelo Gemini, cole sua chave na barra lateral)
 
-> ⏳ O app está no plano gratuito do Streamlit e "dorme" quando fica sem uso. Se aparecer a tela de ativação, clique no botão e aguarde cerca de 1 minuto.
+> O app está no plano gratuito do Streamlit e "dorme" quando fica sem uso. Se aparecer a tela de ativação, clique no botão e aguarde cerca de 1 minuto.
 
 ![CI](https://github.com/Muale-0/assistente-rag/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/Python_3.12-3776AB?style=flat&logo=python&logoColor=white)
