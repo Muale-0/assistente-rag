@@ -1,0 +1,21 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  testes-e-avaliacao:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      # os testes e a avaliação usam só o núcleo (sem Streamlit e sem chamar a API)
+      - run: pip install "pypdf>=4.0,<7" pytest
+      - name: Testes
+        run: pytest -v
+      - name: Avaliação (modo offline)
+        run: python avaliar.py --minimo 0.75
